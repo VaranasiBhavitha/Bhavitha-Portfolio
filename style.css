@@ -1,0 +1,257 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+header {
+    background: #ffffff;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #2563eb;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+/* HOME */
+#home {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+}
+
+#home h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+#home h2 {
+    font-size: 25px;
+    color: #2563eb;
+    margin-bottom: 18px;
+}
+
+#home p {
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 28px;
+}
+
+#home a {
+    background: #2563eb;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: #1e40af;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+section:not(#home) {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 22px;
+}
+
+section p {
+    font-size: 17px;
+    color: #475569;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* SECTION SEPARATION */
+#about, #projects {
+    background: white;
+}
+
+#skills, #contact {
+    background: #f1f5f9;
+}
+
+/* FOOTER SPACE */
+#contact {
+    padding-bottom: 90px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section:not(#home) {
+        padding: 55px 6%;
+    }
+}
+
+/* PROJECT CARDS */
+
+.section-description {
+    margin-bottom: 35px !important;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.15);
+}
+
+.project-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    margin-bottom: 20px;
+}
+
+.project-card span {
+    color: #1d4ed8;
+    background: #eff6ff;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* SKILLS SECTION */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.skill-card {
+    background: white;
+    width: 200px;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    border-bottom: 4px solid #2563eb;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(37,99,235,0.15);
+}
+
+.skill-card h3 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    font-size: 14px;
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.social-links a {
+    background: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #1e3a8a;
+    transform: translateY(-3px);
+}
